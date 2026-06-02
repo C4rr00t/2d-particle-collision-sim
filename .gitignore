@@ -1,0 +1,8 @@
+build/
+cmake-build-debug/
+cmake-build-release/
+*.o
+*.out
+.DS_Store
+.idea/
+.cache/
